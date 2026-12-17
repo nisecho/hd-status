@@ -1,9 +1,9 @@
 {
  "version": 1,
- "checked_at": "2026-12-17T17:22:15Z",
+ "checked_at": "2026-12-17T17:24:16Z",
  "stale_after_minutes": 20,
- "overall": "ok",
- "headline": "All services are working.",
+ "overall": "trouble",
+ "headline": "Some services have trouble.",
  "feed": true,
  "ready": {
   "ok": true,
@@ -24,15 +24,15 @@
      "pct": 99.53
     },
     "7d": {
-     "checks": 2461,
+     "checks": 2462,
      "pct": 99.87
     },
     "30d": {
-     "checks": 7656,
+     "checks": 7657,
      "pct": 99.76
     },
     "90d": {
-     "checks": 8055,
+     "checks": 8056,
      "pct": 99.76
     }
    },
@@ -50,15 +50,15 @@
      "pct": 97.19
     },
     "7d": {
-     "checks": 2461,
+     "checks": 2462,
      "pct": 98.9
     },
     "30d": {
-     "checks": 7656,
+     "checks": 7657,
      "pct": 99.46
     },
     "90d": {
-     "checks": 8055,
+     "checks": 8056,
      "pct": 99.47
     }
    },
@@ -76,15 +76,15 @@
      "pct": 99.53
     },
     "7d": {
-     "checks": 2461,
+     "checks": 2462,
      "pct": 99.87
     },
     "30d": {
-     "checks": 7656,
+     "checks": 7657,
      "pct": 99.96
     },
     "90d": {
-     "checks": 8055,
+     "checks": 8056,
      "pct": 99.96
     }
    },
@@ -102,15 +102,15 @@
      "pct": 100.0
     },
     "7d": {
-     "checks": 2461,
+     "checks": 2462,
      "pct": 100.0
     },
     "30d": {
-     "checks": 7656,
+     "checks": 7657,
      "pct": 100.0
     },
     "90d": {
-     "checks": 8055,
+     "checks": 8056,
      "pct": 100.0
     }
    },
@@ -119,28 +119,28 @@
   {
    "id": "email",
    "name": "Email",
-   "state": "ok",
-   "since": null,
-   "note": null,
+   "state": "trouble",
+   "since": "2026-12-17T17:23:58Z",
+   "note": "Our email service has a fault right now.",
    "uptime": {
     "24h": {
      "checks": 416,
-     "pct": 100.0
+     "pct": 99.75
     },
     "7d": {
-     "checks": 2434,
-     "pct": 100.0
+     "checks": 2435,
+     "pct": 99.95
     },
     "30d": {
-     "checks": 7615,
-     "pct": 100.0
+     "checks": 7616,
+     "pct": 99.98
     },
     "90d": {
-     "checks": 8013,
-     "pct": 100.0
+     "checks": 8014,
+     "pct": 99.98
     }
    },
-   "days": "nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnggggggggggggggggggggggggggggggggggg"
+   "days": "nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnggggggggggggggggggggggggggggggggggp"
   },
   {
    "id": "fax",
@@ -154,15 +154,15 @@
      "pct": 100.0
     },
     "7d": {
-     "checks": 2434,
+     "checks": 2435,
      "pct": 100.0
     },
     "30d": {
-     "checks": 7615,
+     "checks": 7616,
      "pct": 100.0
     },
     "90d": {
-     "checks": 8013,
+     "checks": 8014,
      "pct": 100.0
     }
    },
@@ -180,15 +180,15 @@
      "pct": 100.0
     },
     "7d": {
-     "checks": 2434,
+     "checks": 2435,
      "pct": 100.0
     },
     "30d": {
-     "checks": 7615,
+     "checks": 7616,
      "pct": 100.0
     },
     "90d": {
-     "checks": 8013,
+     "checks": 8014,
      "pct": 100.0
     }
    },
