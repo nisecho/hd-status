@@ -1,6 +1,6 @@
 {
  "version": 1,
- "checked_at": "2026-12-17T13:17:08Z",
+ "checked_at": "2026-12-17T13:22:09Z",
  "stale_after_minutes": 20,
  "overall": "ok",
  "headline": "All services are working.",
@@ -20,7 +20,7 @@
    "note": null,
    "uptime": {
     "24h": {
-     "checks": 431,
+     "checks": 429,
      "pct": 99.53
     },
     "7d": {
@@ -28,11 +28,11 @@
      "pct": 99.91
     },
     "30d": {
-     "checks": 7629,
+     "checks": 7628,
      "pct": 99.77
     },
     "90d": {
-     "checks": 7979,
+     "checks": 7980,
      "pct": 99.77
     }
    },
@@ -46,19 +46,19 @@
    "note": null,
    "uptime": {
     "24h": {
-     "checks": 431,
-     "pct": 96.98
+     "checks": 429,
+     "pct": 97.2
     },
     "7d": {
      "checks": 2434,
      "pct": 98.97
     },
     "30d": {
-     "checks": 7629,
+     "checks": 7628,
      "pct": 99.48
     },
     "90d": {
-     "checks": 7979,
+     "checks": 7980,
      "pct": 99.49
     }
    },
@@ -72,7 +72,7 @@
    "note": null,
    "uptime": {
     "24h": {
-     "checks": 431,
+     "checks": 429,
      "pct": 99.53
     },
     "7d": {
@@ -80,11 +80,11 @@
      "pct": 99.91
     },
     "30d": {
-     "checks": 7629,
+     "checks": 7628,
      "pct": 99.97
     },
     "90d": {
-     "checks": 7979,
+     "checks": 7980,
      "pct": 99.97
     }
    },
@@ -98,7 +98,7 @@
    "note": null,
    "uptime": {
     "24h": {
-     "checks": 431,
+     "checks": 429,
      "pct": 100.0
     },
     "7d": {
@@ -106,11 +106,11 @@
      "pct": 100.0
     },
     "30d": {
-     "checks": 7629,
+     "checks": 7628,
      "pct": 100.0
     },
     "90d": {
-     "checks": 7979,
+     "checks": 7980,
      "pct": 100.0
     }
    },
@@ -124,7 +124,7 @@
    "note": null,
    "uptime": {
     "24h": {
-     "checks": 418,
+     "checks": 417,
      "pct": 100.0
     },
     "7d": {
@@ -132,11 +132,11 @@
      "pct": 100.0
     },
     "30d": {
-     "checks": 7590,
+     "checks": 7589,
      "pct": 100.0
     },
     "90d": {
-     "checks": 7939,
+     "checks": 7940,
      "pct": 100.0
     }
    },
@@ -150,7 +150,7 @@
    "note": null,
    "uptime": {
     "24h": {
-     "checks": 418,
+     "checks": 417,
      "pct": 100.0
     },
     "7d": {
@@ -158,11 +158,11 @@
      "pct": 100.0
     },
     "30d": {
-     "checks": 7590,
+     "checks": 7589,
      "pct": 100.0
     },
     "90d": {
-     "checks": 7939,
+     "checks": 7940,
      "pct": 100.0
     }
    },
@@ -176,7 +176,7 @@
    "note": null,
    "uptime": {
     "24h": {
-     "checks": 418,
+     "checks": 417,
      "pct": 100.0
     },
     "7d": {
@@ -184,11 +184,11 @@
      "pct": 100.0
     },
     "30d": {
-     "checks": 7590,
+     "checks": 7589,
      "pct": 100.0
     },
     "90d": {
-     "checks": 7939,
+     "checks": 7940,
      "pct": 100.0
     }
    },
