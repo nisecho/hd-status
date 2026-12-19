@@ -1,13 +1,13 @@
 {
  "version": 1,
- "checked_at": "2026-12-19T03:52:12Z",
+ "checked_at": "2026-12-19T03:57:13Z",
  "stale_after_minutes": 20,
- "overall": "ok",
- "headline": "All services are working.",
- "feed": true,
+ "overall": "down",
+ "headline": "The website is not answering.",
+ "feed": false,
  "ready": {
   "ok": true,
-  "degraded": false
+  "degraded": null
  },
  "day_zone": "America/Chicago",
  "days_end": "2026-12-18",
@@ -15,80 +15,80 @@
   {
    "id": "app",
    "name": "Website",
-   "state": "ok",
-   "since": null,
+   "state": "trouble",
+   "since": "2026-12-19T03:57:13Z",
    "note": null,
    "uptime": {
     "24h": {
      "checks": 442,
-     "pct": 100.0
+     "pct": 99.77
     },
     "7d": {
-     "checks": 2743,
-     "pct": 99.89
+     "checks": 2744,
+     "pct": 99.85
     },
     "30d": {
      "checks": 7899,
-     "pct": 99.78
+     "pct": 99.77
     },
     "90d": {
-     "checks": 8689,
-     "pct": 99.78
+     "checks": 8690,
+     "pct": 99.76
     }
    },
-   "days": "nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnngggggggggggggggggggggggggggggggggggg"
+   "days": "nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnngggggggggggggggggggggggggggggggggggp"
   },
   {
    "id": "signin",
    "name": "Staff and provider sign-in",
-   "state": "ok",
-   "since": null,
+   "state": "trouble",
+   "since": "2026-12-19T03:57:13Z",
    "note": null,
    "uptime": {
     "24h": {
      "checks": 442,
-     "pct": 98.86
+     "pct": 98.64
     },
     "7d": {
-     "checks": 2743,
-     "pct": 98.86
+     "checks": 2744,
+     "pct": 98.83
     },
     "30d": {
      "checks": 7899,
-     "pct": 99.41
+     "pct": 99.4
     },
     "90d": {
-     "checks": 8689,
-     "pct": 99.44
+     "checks": 8690,
+     "pct": 99.43
     }
    },
-   "days": "nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnngggggggggggggggggggggggggggggggggggg"
+   "days": "nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnngggggggggggggggggggggggggggggggggggp"
   },
   {
    "id": "agency",
    "name": "Agency portal sign-in",
-   "state": "ok",
-   "since": null,
+   "state": "trouble",
+   "since": "2026-12-19T03:57:13Z",
    "note": null,
    "uptime": {
     "24h": {
      "checks": 442,
-     "pct": 100.0
+     "pct": 99.77
     },
     "7d": {
-     "checks": 2743,
-     "pct": 99.89
+     "checks": 2744,
+     "pct": 99.85
     },
     "30d": {
      "checks": 7899,
-     "pct": 99.96
+     "pct": 99.94
     },
     "90d": {
-     "checks": 8689,
-     "pct": 99.96
+     "checks": 8690,
+     "pct": 99.95
     }
    },
-   "days": "nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnngggggggggggggggggggggggggggggggggggg"
+   "days": "nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnngggggggggggggggggggggggggggggggggggp"
   },
   {
    "id": "site",
@@ -102,7 +102,7 @@
      "pct": 100.0
     },
     "7d": {
-     "checks": 2743,
+     "checks": 2744,
      "pct": 100.0
     },
     "30d": {
@@ -110,85 +110,7 @@
      "pct": 100.0
     },
     "90d": {
-     "checks": 8689,
-     "pct": 100.0
-    }
-   },
-   "days": "nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnngggggggggggggggggggggggggggggggggggg"
-  },
-  {
-   "id": "email",
-   "name": "Email",
-   "state": "ok",
-   "since": null,
-   "note": null,
-   "uptime": {
-    "24h": {
-     "checks": 437,
-     "pct": 100.0
-    },
-    "7d": {
-     "checks": 2712,
-     "pct": 99.96
-    },
-    "30d": {
-     "checks": 7853,
-     "pct": 99.98
-    },
-    "90d": {
-     "checks": 8641,
-     "pct": 99.98
-    }
-   },
-   "days": "nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnngggggggggggggggggggggggggggggggggggg"
-  },
-  {
-   "id": "fax",
-   "name": "Fax",
-   "state": "ok",
-   "since": null,
-   "note": null,
-   "uptime": {
-    "24h": {
-     "checks": 437,
-     "pct": 100.0
-    },
-    "7d": {
-     "checks": 2712,
-     "pct": 100.0
-    },
-    "30d": {
-     "checks": 7853,
-     "pct": 100.0
-    },
-    "90d": {
-     "checks": 8641,
-     "pct": 100.0
-    }
-   },
-   "days": "nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnngggggggggggggggggggggggggggggggggggg"
-  },
-  {
-   "id": "texts",
-   "name": "Text messages",
-   "state": "ok",
-   "since": null,
-   "note": null,
-   "uptime": {
-    "24h": {
-     "checks": 437,
-     "pct": 100.0
-    },
-    "7d": {
-     "checks": 2712,
-     "pct": 100.0
-    },
-    "30d": {
-     "checks": 7853,
-     "pct": 100.0
-    },
-    "90d": {
-     "checks": 8641,
+     "checks": 8690,
      "pct": 100.0
     }
    },
