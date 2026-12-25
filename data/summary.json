@@ -1,10 +1,10 @@
 {
  "version": 1,
- "checked_at": "2026-12-25T20:29:16Z",
+ "checked_at": "2026-12-25T20:32:16Z",
  "stale_after_minutes": 20,
- "overall": "ok",
- "headline": "All services are working.",
- "feed": true,
+ "overall": "trouble",
+ "headline": "Some services have trouble.",
+ "feed": false,
  "ready": {
   "ok": true,
   "degraded": false
@@ -32,7 +32,7 @@
      "pct": 99.84
     },
     "90d": {
-     "checks": 11420,
+     "checks": 11421,
      "pct": 99.8
     }
    },
@@ -41,28 +41,28 @@
   {
    "id": "signin",
    "name": "Staff and provider sign-in",
-   "state": "ok",
-   "since": null,
+   "state": "trouble",
+   "since": "2026-12-25T20:32:16Z",
    "note": null,
    "uptime": {
     "24h": {
      "checks": 440,
-     "pct": 99.09
+     "pct": 98.86
     },
     "7d": {
      "checks": 2866,
-     "pct": 98.77
+     "pct": 98.74
     },
     "30d": {
      "checks": 9396,
-     "pct": 99.21
+     "pct": 99.2
     },
     "90d": {
-     "checks": 11420,
+     "checks": 11421,
      "pct": 99.29
     }
    },
-   "days": "nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnggggggggggggggggggggggggggggggggggggpgggggg"
+   "days": "nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnggggggggggggggggggggggggggggggggggggpgggggp"
   },
   {
    "id": "agency",
@@ -84,7 +84,7 @@
      "pct": 99.93
     },
     "90d": {
-     "checks": 11420,
+     "checks": 11421,
      "pct": 99.94
     }
    },
@@ -110,85 +110,7 @@
      "pct": 100.0
     },
     "90d": {
-     "checks": 11420,
-     "pct": 100.0
-    }
-   },
-   "days": "nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnggggggggggggggggggggggggggggggggggggggggggg"
-  },
-  {
-   "id": "email",
-   "name": "Email",
-   "state": "ok",
-   "since": null,
-   "note": null,
-   "uptime": {
-    "24h": {
-     "checks": 436,
-     "pct": 100.0
-    },
-    "7d": {
-     "checks": 2831,
-     "pct": 100.0
-    },
-    "30d": {
-     "checks": 9322,
-     "pct": 99.98
-    },
-    "90d": {
-     "checks": 11340,
-     "pct": 99.99
-    }
-   },
-   "days": "nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnggggggggggggggggggggggggggggggggggggggggggg"
-  },
-  {
-   "id": "fax",
-   "name": "Fax",
-   "state": "ok",
-   "since": null,
-   "note": null,
-   "uptime": {
-    "24h": {
-     "checks": 436,
-     "pct": 100.0
-    },
-    "7d": {
-     "checks": 2831,
-     "pct": 100.0
-    },
-    "30d": {
-     "checks": 9322,
-     "pct": 100.0
-    },
-    "90d": {
-     "checks": 11340,
-     "pct": 100.0
-    }
-   },
-   "days": "nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnggggggggggggggggggggggggggggggggggggggggggg"
-  },
-  {
-   "id": "texts",
-   "name": "Text messages",
-   "state": "ok",
-   "since": null,
-   "note": null,
-   "uptime": {
-    "24h": {
-     "checks": 436,
-     "pct": 100.0
-    },
-    "7d": {
-     "checks": 2831,
-     "pct": 100.0
-    },
-    "30d": {
-     "checks": 9322,
-     "pct": 100.0
-    },
-    "90d": {
-     "checks": 11340,
+     "checks": 11421,
      "pct": 100.0
     }
    },
