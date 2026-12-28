@@ -1,6 +1,6 @@
 {
  "version": 1,
- "checked_at": "2026-12-28T11:58:04Z",
+ "checked_at": "2026-12-28T12:02:10Z",
  "stale_after_minutes": 20,
  "overall": "ok",
  "headline": "All services are working.",
@@ -20,7 +20,7 @@
    "note": null,
    "uptime": {
     "24h": {
-     "checks": 439,
+     "checks": 438,
      "pct": 100.0
     },
     "7d": {
@@ -29,10 +29,10 @@
     },
     "30d": {
      "checks": 10034,
-     "pct": 99.86
+     "pct": 99.87
     },
     "90d": {
-     "checks": 12590,
+     "checks": 12591,
      "pct": 99.82
     }
    },
@@ -46,7 +46,7 @@
    "note": null,
    "uptime": {
     "24h": {
-     "checks": 439,
+     "checks": 438,
      "pct": 98.63
     },
     "7d": {
@@ -55,10 +55,10 @@
     },
     "30d": {
      "checks": 10034,
-     "pct": 99.1
+     "pct": 99.11
     },
     "90d": {
-     "checks": 12590,
+     "checks": 12591,
      "pct": 99.22
     }
    },
@@ -72,7 +72,7 @@
    "note": null,
    "uptime": {
     "24h": {
-     "checks": 439,
+     "checks": 438,
      "pct": 100.0
     },
     "7d": {
@@ -84,7 +84,7 @@
      "pct": 99.94
     },
     "90d": {
-     "checks": 12590,
+     "checks": 12591,
      "pct": 99.95
     }
    },
@@ -98,7 +98,7 @@
    "note": null,
    "uptime": {
     "24h": {
-     "checks": 439,
+     "checks": 438,
      "pct": 100.0
     },
     "7d": {
@@ -110,7 +110,7 @@
      "pct": 100.0
     },
     "90d": {
-     "checks": 12590,
+     "checks": 12591,
      "pct": 100.0
     }
    },
@@ -124,7 +124,7 @@
    "note": null,
    "uptime": {
     "24h": {
-     "checks": 433,
+     "checks": 432,
      "pct": 100.0
     },
     "7d": {
@@ -132,11 +132,11 @@
      "pct": 100.0
     },
     "30d": {
-     "checks": 9944,
+     "checks": 9945,
      "pct": 99.98
     },
     "90d": {
-     "checks": 12493,
+     "checks": 12494,
      "pct": 99.99
     }
    },
@@ -150,7 +150,7 @@
    "note": null,
    "uptime": {
     "24h": {
-     "checks": 433,
+     "checks": 432,
      "pct": 100.0
     },
     "7d": {
@@ -158,11 +158,11 @@
      "pct": 100.0
     },
     "30d": {
-     "checks": 9944,
+     "checks": 9945,
      "pct": 100.0
     },
     "90d": {
-     "checks": 12493,
+     "checks": 12494,
      "pct": 100.0
     }
    },
@@ -176,7 +176,7 @@
    "note": null,
    "uptime": {
     "24h": {
-     "checks": 433,
+     "checks": 432,
      "pct": 100.0
     },
     "7d": {
@@ -184,11 +184,11 @@
      "pct": 100.0
     },
     "30d": {
-     "checks": 9944,
+     "checks": 9945,
      "pct": 100.0
     },
     "90d": {
-     "checks": 12493,
+     "checks": 12494,
      "pct": 100.0
     }
    },
