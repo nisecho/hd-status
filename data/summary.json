@@ -1,6 +1,6 @@
 {
  "version": 1,
- "checked_at": "2026-12-29T13:12:14Z",
+ "checked_at": "2026-12-29T13:14:21Z",
  "stale_after_minutes": 20,
  "overall": "ok",
  "headline": "All services are working.",
@@ -24,15 +24,15 @@
      "pct": 100.0
     },
     "7d": {
-     "checks": 3053,
+     "checks": 3052,
      "pct": 100.0
     },
     "30d": {
-     "checks": 10226,
+     "checks": 10227,
      "pct": 99.87
     },
     "90d": {
-     "checks": 13022,
+     "checks": 13023,
      "pct": 99.83
     }
    },
@@ -50,15 +50,15 @@
      "pct": 98.3
     },
     "7d": {
-     "checks": 3053,
+     "checks": 3052,
      "pct": 98.88
     },
     "30d": {
-     "checks": 10226,
+     "checks": 10227,
      "pct": 99.06
     },
     "90d": {
-     "checks": 13022,
+     "checks": 13023,
      "pct": 99.2
     }
    },
@@ -76,15 +76,15 @@
      "pct": 100.0
     },
     "7d": {
-     "checks": 3053,
+     "checks": 3052,
      "pct": 100.0
     },
     "30d": {
-     "checks": 10226,
+     "checks": 10227,
      "pct": 99.94
     },
     "90d": {
-     "checks": 13022,
+     "checks": 13023,
      "pct": 99.95
     }
    },
@@ -102,15 +102,15 @@
      "pct": 100.0
     },
     "7d": {
-     "checks": 3053,
+     "checks": 3052,
      "pct": 100.0
     },
     "30d": {
-     "checks": 10226,
+     "checks": 10227,
      "pct": 100.0
     },
     "90d": {
-     "checks": 13022,
+     "checks": 13023,
      "pct": 100.0
     }
    },
@@ -128,15 +128,15 @@
      "pct": 100.0
     },
     "7d": {
-     "checks": 3019,
+     "checks": 3018,
      "pct": 100.0
     },
     "30d": {
-     "checks": 10130,
+     "checks": 10131,
      "pct": 99.99
     },
     "90d": {
-     "checks": 12918,
+     "checks": 12919,
      "pct": 99.99
     }
    },
@@ -154,15 +154,15 @@
      "pct": 100.0
     },
     "7d": {
-     "checks": 3019,
+     "checks": 3018,
      "pct": 100.0
     },
     "30d": {
-     "checks": 10130,
+     "checks": 10131,
      "pct": 100.0
     },
     "90d": {
-     "checks": 12918,
+     "checks": 12919,
      "pct": 100.0
     }
    },
@@ -180,15 +180,15 @@
      "pct": 100.0
     },
     "7d": {
-     "checks": 3019,
+     "checks": 3018,
      "pct": 100.0
     },
     "30d": {
-     "checks": 10130,
+     "checks": 10131,
      "pct": 100.0
     },
     "90d": {
-     "checks": 12918,
+     "checks": 12919,
      "pct": 100.0
     }
    },
