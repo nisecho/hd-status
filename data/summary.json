@@ -1,6 +1,6 @@
 {
  "version": 1,
- "checked_at": "2027-01-01T02:57:08Z",
+ "checked_at": "2027-01-01T03:02:12Z",
  "stale_after_minutes": 20,
  "overall": "ok",
  "headline": "All services are working.",
@@ -20,7 +20,7 @@
    "note": null,
    "uptime": {
     "24h": {
-     "checks": 436,
+     "checks": 434,
      "pct": 100.0
     },
     "7d": {
@@ -32,7 +32,7 @@
      "pct": 99.88
     },
     "90d": {
-     "checks": 14141,
+     "checks": 14142,
      "pct": 99.84
     }
    },
@@ -46,8 +46,8 @@
    "note": null,
    "uptime": {
     "24h": {
-     "checks": 436,
-     "pct": 99.31
+     "checks": 434,
+     "pct": 99.3
     },
     "7d": {
      "checks": 3041,
@@ -58,7 +58,7 @@
      "pct": 99.03
     },
     "90d": {
-     "checks": 14141,
+     "checks": 14142,
      "pct": 99.2
     }
    },
@@ -72,7 +72,7 @@
    "note": null,
    "uptime": {
     "24h": {
-     "checks": 436,
+     "checks": 434,
      "pct": 100.0
     },
     "7d": {
@@ -84,7 +84,7 @@
      "pct": 99.94
     },
     "90d": {
-     "checks": 14141,
+     "checks": 14142,
      "pct": 99.95
     }
    },
@@ -98,7 +98,7 @@
    "note": null,
    "uptime": {
     "24h": {
-     "checks": 436,
+     "checks": 434,
      "pct": 100.0
     },
     "7d": {
@@ -110,7 +110,7 @@
      "pct": 100.0
     },
     "90d": {
-     "checks": 14141,
+     "checks": 14142,
      "pct": 100.0
     }
    },
@@ -124,7 +124,7 @@
    "note": null,
    "uptime": {
     "24h": {
-     "checks": 433,
+     "checks": 431,
      "pct": 100.0
     },
     "7d": {
@@ -136,7 +136,7 @@
      "pct": 99.99
     },
     "90d": {
-     "checks": 14029,
+     "checks": 14030,
      "pct": 99.99
     }
    },
@@ -150,7 +150,7 @@
    "note": null,
    "uptime": {
     "24h": {
-     "checks": 433,
+     "checks": 431,
      "pct": 100.0
     },
     "7d": {
@@ -162,7 +162,7 @@
      "pct": 100.0
     },
     "90d": {
-     "checks": 14029,
+     "checks": 14030,
      "pct": 100.0
     }
    },
@@ -176,7 +176,7 @@
    "note": null,
    "uptime": {
     "24h": {
-     "checks": 433,
+     "checks": 431,
      "pct": 100.0
     },
     "7d": {
@@ -188,7 +188,7 @@
      "pct": 100.0
     },
     "90d": {
-     "checks": 14029,
+     "checks": 14030,
      "pct": 100.0
     }
    },
